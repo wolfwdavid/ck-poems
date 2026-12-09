@@ -1,0 +1,15 @@
+{
+	"slug": "poems",
+	"name": "Poems",
+	"version": "1.0.0",
+	"blurb": "Twelve poems written from 2018 to 2026.",
+	"repo": "wolfwdavid/ck-poems",
+	"live": "https://wolfwdavid.github.io/ck-poems/",
+	"data": {
+		"kind": "collection",
+		"notes": 12,
+		"images": 0,
+		"documents": 0,
+		"media": 0
+	}
+}
